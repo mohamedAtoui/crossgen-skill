@@ -17,11 +17,11 @@ Use this template for the user-facing report at the end of a CrossGen run. Adapt
 - **Parallel paths:** <N> (original + <N-1> reframings)
 - **Total solutions before dedup:** <X>
 - **After deduplication:** <Y>
-- **Solutions verified novel (≥0.5):** <Z>
+- **Solutions with model-assessed novelty ≥0.5:** <Z>
 - **Solutions pushed:** <P>
 - **Evolved variants:** <E>
 - **Final ranked solutions:** <F>
-- **Average verified novelty:** <0.XX>
+- **Average model-assessed novelty:** <0.XX>
 - **Top combined score:** <0.XX>
 
 ## Reformulations
