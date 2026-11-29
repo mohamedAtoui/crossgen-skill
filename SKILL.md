@@ -1,11 +1,13 @@
 ---
 name: crossgen
-description: Generate genuinely novel solutions to hard problems by structurally mapping mechanisms from distant domains (biology, physics, arts, ecology). Use when the user asks for "creative ideas", "novel approaches", "cross-domain inspiration", "biomimicry", "TRIZ", "lateral thinking", "first-principles solutions", or any phrasing like "how can we solve / improve / redesign X" where the user wants non-obvious answers rather than incremental ones. Runs a 9-stage pipeline (reformulate → decompose → abstract → expand → mine → synthesize → verify → evaluate → evolve) grounded in Gentner's Structure-Mapping Theory, TRIZ contradiction analysis, and biomimicry. Produces ranked solutions with concrete steps, testable predictions, and honest failure modes — not generic brainstorming.
+description: Explore candidate solutions to hard problems by structurally mapping mechanisms from distant domains (biology, physics, arts, ecology). Use when the user asks for "creative ideas", "novel approaches", "cross-domain inspiration", "biomimicry", "TRIZ", "lateral thinking", "first-principles solutions", or any phrasing like "how can we solve / improve / redesign X" where the user wants non-obvious answers rather than incremental ones. Runs a 9-stage pipeline (reformulate → decompose → abstract → expand → mine → synthesize → verify → evaluate → evolve) grounded in Gentner's Structure-Mapping Theory, TRIZ contradiction analysis, and biomimicry. Produces ranked solutions with concrete steps, testable predictions, and honest failure modes — not generic brainstorming.
 ---
 
 # CrossGen — Cross-Domain Idea Generator
 
-A rigorous pipeline for transferring mechanisms across domains. Not analogy as a creativity gimmick — analogy as a precise structural mapping discipline.
+A structured workflow for transferring candidate mechanisms across domains. Outputs are hypotheses for investigation, not verified inventions.
+
+Scores are model assessments. Never claim that a literature search proves novelty. If no sources were checked, label the prior-work assessment unverified. Label numerical predictions as estimates unless supported by a cited calculation or measurement.
 
 ## When to invoke
 
@@ -124,16 +126,16 @@ Convert each analogy into a concrete solution:
 
 After all 3 paths run, you'll have many solutions. **Deduplicate** by (source_domain, source_mechanism) lowercased.
 
-### Stage 6 — Verify novelty
+### Stage 6 — Check prior work
 
-For each solution, think hard: what existing approaches, methods, inventions, patents, or published ideas already solve this problem similarly? Consider academic literature, industry practice, prior cross-domain transfers.
+Search available primary sources and record the queries and citations. If search is unavailable, label this stage unverified and do not imply external verification. For each solution, consider what existing approaches, methods, inventions, patents, or published ideas already solve this problem similarly? Consider academic literature, industry practice, prior cross-domain transfers.
 
 Score `verified_novelty_score`:
 - 0.0–0.2: this exact approach is well-known
 - 0.2–0.4: close variants exist, minor twist
 - 0.4–0.6: related approaches exist but this combines elements in a new way
-- 0.6–0.8: genuinely novel combination or transfer, not previously attempted
-- 0.8–1.0: no known similar approach exists
+- 0.6–0.8: potentially distinct combination; external novelty remains unverified
+- 0.8–1.0: no close match found in the recorded search; not proof of absence
 
 For any solution scoring <0.5, **push it**: rewrite to maximize novelty while preserving the structural mapping and the unique aspect of the source mechanism. Keep it practical.
 

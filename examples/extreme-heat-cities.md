@@ -1,3 +1,5 @@
+> Generated illustration. Scores and physical predictions below are model outputs; no independent novelty review, prototype measurements, or engineering validation is provided.
+
 # Example — Extreme heat cities
 
 An abridged real CrossGen run. Use this as the quality bar: structural depth, named mechanisms, "where it breaks" addressed in concrete steps, testable predictions with quantitative thresholds.
@@ -18,11 +20,11 @@ An abridged real CrossGen run. Use this as the quality bar: structural depth, na
 - **Parallel paths:** 3 (original + 2 reframings)
 - **Total solutions before dedup:** 32
 - **After deduplication:** 32
-- **Solutions verified novel (≥0.5):** 32
+- **Solutions with model-assessed novelty ≥0.5:** 32
 - **Solutions pushed:** 5
 - **Evolved variants:** 8
 - **Final ranked solutions:** 40
-- **Average verified novelty:** 0.65
+- **Average model-assessed novelty:** 0.65
 - **Top combined score:** 0.77
 
 ## Reformulations (2 selected from 5)
